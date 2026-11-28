@@ -1,18 +1,37 @@
-# toon-handler.
-Toon Handler – Terms of Service
+Toon Handler – Privacy Policy
 
 Last Updated: November 28, 2026
 
-Welcome to Toon Handler!
+Your privacy is important to Toon Handler.
 
-By using Toon Handler, you agree to these terms:
+Information Collection
 
-1. Do not use Toon Handler to harass, threaten, or harm others.
-2. Do not abuse, exploit, or attempt to break the bot.
-3. Do not use Toon Handler for illegal activities.
-4. Follow Discord’s Terms of Service and Community Guidelines.
-5. Server administrators are responsible for how they use the bot.
+Depending on the features enabled, Toon Handler may process:
 
-Toon Handler reserves the right to restrict access to users who violate these terms.
+* Discord User IDs
+* Discord Server IDs
+* Command interactions
+* Information required for moderation and logging features
 
-Contact: mico4421@gmail.com for any bugs or reports.
+How We Use Information
+
+Information may be used to:
+
+* Provide bot functionality.
+* Process commands.
+* Provide moderation features.
+* Maintain server settings.
+
+Information Sharing
+
+Toon Handler does not sell personal information.
+
+Data Requests
+
+Users may contact us to ask questions about their information or request deletion.
+
+Contact
+
+For privacy-related questions, contact:
+
+mico4421@gmail.com
