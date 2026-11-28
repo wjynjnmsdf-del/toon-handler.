@@ -1,37 +1,28 @@
-Toon Handler – Privacy Policy
 
-Last Updated: November 28, 2026
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Toon Handler Privacy Policy</title>
+</head>
+<body>
+  <h1>Toon Handler Privacy Policy</h1>
+  <p>Last Updated: November 28, 2026</p>
 
-Your privacy is important to Toon Handler.
+  <h2>Information Collection</h2>
+  <p>Toon Handler may process Discord User IDs, Server IDs, command interactions, and information required for moderation and logging features.</p>
 
-Information Collection
+  <h2>How We Use Information</h2>
+  <p>Information is used to provide bot functionality, process commands, provide moderation features, and maintain server settings.</p>
 
-Depending on the features enabled, Toon Handler may process:
+  <h2>Information Sharing</h2>
+  <p>Toon Handler does not sell personal information.</p>
 
-* Discord User IDs
-* Discord Server IDs
-* Command interactions
-* Information required for moderation and logging features
+  <h2>Data Requests</h2>
+  <p>Contact us to ask questions about your information or request deletion.</p>
 
-How We Use Information
-
-Information may be used to:
-
-* Provide bot functionality.
-* Process commands.
-* Provide moderation features.
-* Maintain server settings.
-
-Information Sharing
-
-Toon Handler does not sell personal information.
-
-Data Requests
-
-Users may contact us to ask questions about their information or request deletion.
-
-Contact
-
-For privacy-related questions, contact:
-
-mico4421@gmail.com
+  <h2>Contact</h2>
+  <p>mico4421@gmail.com</p>
+</body>
+</html>
