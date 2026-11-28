@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Toon Handler Privacy Policy</title>
+  Toon Handler Privacy Policy
 </head>
 <body>
   <h1>Toon Handler Privacy Policy</h1>
