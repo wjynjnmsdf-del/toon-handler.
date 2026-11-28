@@ -1,17 +1,33 @@
-Toon Handler – Terms of Service
 
-Last Updated: November 28, 2026
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  Toon Handler Terms of Service
+</head>
+<body>
+  <h1>Toon Handler Terms of Service</h1>
+  <p>Last Updated: November 28, 2026</p>
 
-Welcome to Toon Handler!
+  <h2>1. Acceptance</h2>
+  <p>By using Toon Handler, you agree to these terms.</p>
 
-By using Toon Handler, you agree to these terms:
+  <h2>2. Rules</h2>
+  <ul>
+    <li>Do not use the bot to harass or harm others.</li>
+    <li>Do not abuse or exploit the bot.</li>
+    <li>Do not use the bot for illegal activities.</li>
+    <li>Follow Discord's Terms of Service and Community Guidelines.</li>
+  </ul>
 
-1. Do not use Toon Handler to harass, threaten, or harm others.
-2. Do not abuse, exploit, or attempt to break the bot.
-3. Do not use Toon Handler for illegal activities.
-4. Follow Discord’s Terms of Service and Community Guidelines.
-5. Server administrators are responsible for how they use the bot.
+  <h2>3. Server Responsibility</h2>
+  <p>Server administrators are responsible for how they use Toon Handler.</p>
 
-Toon Handler reserves the right to restrict access to users who violate these terms.
+  <h2>4. Restrictions</h2>
+  <p>Access may be restricted if these terms are violated.</p>
 
-Contact: mico4421@gmail.com
+  <h2>5. Contact</h2>
+  <p>mico4421@gmail.com</p>
+</body>
+</html>
