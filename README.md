@@ -15,4 +15,4 @@ By using Toon Handler, you agree to these terms:
 
 Toon Handler reserves the right to restrict access to users who violate these terms.
 
-Contact: mico4421@gmail.com
+Contact: mico4421@gmail.com for any bugs or reports.
